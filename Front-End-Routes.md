@@ -27,6 +27,6 @@ This page displays individual FauxTweets with associated FauxComments and FauxLi
 * `PUT /fauxtweets/:id`
 * `DELETE /fauxtweets/:id`
 * `POST /fauxtweets/:id/fauxlikes`
-* `DELETE /fauxtweets/:idfaux/likes`
+* `DELETE /fauxtweets/:id/fauxlikes`
 * `POST /fauxtweets/:id/fauxcomments`
 * `DELETE /fauxtweets/:id/fauxcomments`
