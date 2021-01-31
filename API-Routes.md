@@ -2,7 +2,7 @@ This web app uses the following API routes to dynamically update the page to cre
 
 ## FauxTweets
 * A logged in user may delete one of their own FauxComments, removing it from the list of visible FauxComments without causing a refresh/redirect.
-    * `DELETE /api/fauxtweets/:id`
+    * `DELETE /api/fauxcomments/:id`
 
 ## FauxLikes
 * A logged in user can FauxLike or FauxUnlike a FauxTweet or FauxComment with visible confirmation without causing a refresh/redirect.
